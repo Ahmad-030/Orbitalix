@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0D0D1A">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="28dp"
+        android:background="#12121F">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💡  HOW TO PLAY"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#EEEEFF"
+            android:letterSpacing="0.08" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="28dp">
+
+            <!-- Tip 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#1A1A2E"
+                android:padding="24dp"
+                android:layout_marginBottom="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🔮  Move Your Orb"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#7C4DFF"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Drag your finger across the screen to move your white orb. It follows your touch instantly."
+                    android:textSize="14sp"
+                    android:textColor="#AAAABC"
+                    android:lineSpacingExtra="4dp" />
+            </LinearLayout>
+
+            <!-- Tip 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#1A1A2E"
+                android:padding="24dp"
+                android:layout_marginBottom="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="✨  Collect Glowing Orbs"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#7C4DFF"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Glowing coloured orbs appear all over the screen. Touch them with your orb to collect them and earn points."
+                    android:textSize="14sp"
+                    android:textColor="#AAAABC"
+                    android:lineSpacingExtra="4dp" />
+            </LinearLayout>
+
+            <!-- Tip 3 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#1A1A2E"
+                android:padding="24dp"
+                android:layout_marginBottom="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⏱  Beat the Clock"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#7C4DFF"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Each game lasts 30 seconds. Watch the purple progress bar at the top — it turns red when time is almost up!"
+                    android:textSize="14sp"
+                    android:textColor="#AAAABC"
+                    android:lineSpacingExtra="4dp" />
+            </LinearLayout>
+
+            <!-- Tip 4 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#1A1A2E"
+                android:padding="24dp"
+                android:layout_marginBottom="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📈  Increasing Difficulty"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#7C4DFF"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="As the game progresses, orbs appear faster and disappear sooner. Stay focused and move quickly!"
+                    android:textSize="14sp"
+                    android:textColor="#AAAABC"
+                    android:lineSpacingExtra="4dp" />
+            </LinearLayout>
+
+            <!-- Tip 5 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#1A1A2E"
+                android:padding="24dp"
+                android:layout_marginBottom="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🏆  Beat Your High Score"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#7C4DFF"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Your best score is saved automatically. Check the Score History screen to see all your past runs."
+                    android:textSize="14sp"
+                    android:textColor="#AAAABC"
+                    android:lineSpacingExtra="4dp" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Back Button -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:background="#12121F">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="← BACK"
+            android:textSize="15sp"
+            android:textColor="#BBBBCC"
+            android:backgroundTint="#1A1A2E" />
+    </LinearLayout>
+
+</LinearLayout>
